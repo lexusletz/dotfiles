@@ -2,56 +2,48 @@
 TERM = "xterm-256color"
 
 [window]
-padding.x = 10
-padding.y = 10
+padding = { x = 8, y = 8 }
+dynamic_padding = true
+opacity = 0.96
 
 startup_mode = "Maximized"
 
 [font]
-normal.family = "BlexMono Nerd Font"
-normal.style = "SemiBold"
-
-# Only uncomment when need to disable italics
-italic.family = "BlexMono Nerd Font"
-italic.style = "SemiBold"
-
-size = 12
+normal = { family = "JetBrainsMono Nerd Font", style = "Regular" }
+size = 9.5
 
 [keyboard]
 bindings = [{ key = "Return", mods = "Shift", chars = "\u001b\r"}]
 
 [colors]
-draw_bold_text_with_bright_colors = true
-
-[colors.bright]
-black = "#949494"
-blue = "#74b2ff"
-cyan = "#85dc85"
-green = "#36c692"
-magenta = "#ae81ff"
-red = "#ff5189"
-white = "#e4e4e4"
-yellow = "#c6c684"
+[colors.primary]
+background = "#0f161d"
+foreground = "#d3dde7"
 
 [colors.cursor]
-cursor = "#8e8e8e"
-text = "#080808"
-
-[colors.normal]
-black = "#323437"
-blue = "#80a0ff"
-cyan = "#79dac8"
-green = "#8cc85f"
-magenta = "#cf87e8"
-red = "#ff5d5d"
-white = "#c6c6c6"
-yellow = "#e3c78a"
-
-[colors.primary]
-background = "#080808"
-bright_foreground = "#eeeeee"
-foreground = "#bdbdbd"
+text = "#0f161d"
+cursor = "#7ab6d6"
 
 [colors.selection]
-background = "#b2ceee"
-text = "#080808"
+text = "#eaf2f8"
+background = "#2e5f7a"
+
+[colors.normal]
+black   = "#121a22"
+red     = "#c77d7d"
+green   = "#8fc7a4"
+yellow  = "#e0c88a"
+blue    = "#5f9fbe"
+magenta = "#9a8fb3"
+cyan    = "#7ab6c8"
+white   = "#c5d1de"
+
+[colors.bright]
+black   = "#3a4d5f"
+red     = "#e09a9a"
+green   = "#a8d9ba"
+yellow  = "#ecdca6"
+blue    = "#7ab6d6"
+magenta = "#b2a6cc"
+cyan    = "#98ccd9"
+white   = "#eaf2f8"
