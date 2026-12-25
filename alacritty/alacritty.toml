@@ -9,8 +9,8 @@ opacity = 0.96
 startup_mode = "Maximized"
 
 [font]
-normal = { family = "JetBrainsMono Nerd Font", style = "Regular" }
-size = 9.5
+normal = { family = "JetBrainsMono Nerd Font", style = "Bold" }
+size = 7
 
 [keyboard]
 bindings = [{ key = "Return", mods = "Shift", chars = "\u001b\r"}]
